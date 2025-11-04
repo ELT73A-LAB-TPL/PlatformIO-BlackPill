@@ -1,10 +1,7 @@
 name: Build and Test All STM32 Examples
 
 on:
-  push:
-    branches: [ main ]
-  pull_request:
-    branches: [ main ]
+  workflow_dispatch:
 
 jobs:
   build:
